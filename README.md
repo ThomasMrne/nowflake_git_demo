@@ -1,2 +1,2 @@
-# nowflake_git_demo
+# Snowflake_git_demo
 Dépôt pour les démo Snowflake
